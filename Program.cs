@@ -1,28 +1,12 @@
 ﻿using System;
 
-class Program
+namespace Lista03
 {
-    static void Main(string[] args)
+    internal class Program
     {
-        double[] notas = new double[5];
-        double soma = 0;
-        double media;
-
-        // Leitura das notas
-        for (int i = 0; i < notas.Length; i++)
+        static void Main(string[] args)
         {
-            Console.Write("Informe a nota: ");
-            notas[i] = double.Parse(Console.ReadLine());
-
-            soma += notas[i];
+            Menu.Mostrar();
         }
-
-        // Cálculo da média
-        media = soma / notas.Length;
-
-        // Saída
-        Console.WriteLine();
-        Console.WriteLine("Soma das notas: " + soma);
-        Console.WriteLine("Média final: " + media);
     }
 }
